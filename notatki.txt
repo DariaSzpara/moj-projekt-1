@@ -1,2 +1,1 @@
-pierwsza notatka
-druga wersja
+Wersja z main
