@@ -1,2 +1,3 @@
 Wersja z feature
 nowa linia z main
+moja lokalna zmiana
